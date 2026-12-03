@@ -3,4 +3,4 @@ requests>=2.34.2,<3
 plyer>=2.1.0
 platformdirs>=4.14.5,<5
 playsound3>=3.3.2,<4
-imageio-ffmpeg>=0.8.1,<0.9
+imageio-ffmpeg>=0.8.2,<0.9
